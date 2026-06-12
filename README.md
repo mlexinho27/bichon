@@ -1,2 +1,2 @@
 # bichon
-Wir versuchen ein Zeiterfassungstool zu programmieren. 
+Wir versuchen, ein Zeiterfassungstool zu programmieren. 
